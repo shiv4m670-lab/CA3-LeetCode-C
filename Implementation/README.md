@@ -5,7 +5,7 @@
 - **Course / Section:** P124:BCA(2026)
 - **Programming Language:** C
 - **LeetCode Profile URL:** https://leetcode.com/u/shivam_kuma_/
-- **GitHub Repository URL:** https://github.com
+- **GitHub Repository URL:** (https://github.com/shiv4m670-lab)
 
 ## Summary of Completed Problems
 - **Easy:** 9/9 Completed
